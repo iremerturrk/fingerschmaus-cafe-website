@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/26329552/README.1.md)
 # fingerschmaus
 
 > Börek, Matcha, Cookies & Specialty Coffee — handgemacht in Augsburg.
